@@ -6,10 +6,10 @@ describe("App root integration", () => {
   it("renders marketing landing page by default for unauthenticated visitors", () => {
     render(<App />);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-      /Messy bug report in\. Clear ticket out\./i
+      /Bug tracking built for small teams who actually ship\./i
     );
     expect(
-      screen.getAllByRole("button", { name: /Try the demo workspace/i }).length
+      screen.getAllByRole("button", { name: /Try Demo Workspace/i }).length
     ).toBeGreaterThanOrEqual(1);
   });
 });
